@@ -1,0 +1,91 @@
+UNDER ONE ROOF / «ПОД ОДНОЙ КРЫШЕЙ» — прототип
+Некоммерческий проект. Сторонние материалы и их лицензии:
+
+Хозяин и хозяйка (модели, текстуры, анимации): Microsoft Rocketbox Avatar Library,
+аватары Male_Adult_13 и Female_Adult_12, семь анимаций из набора
+  https://github.com/microsoft/Microsoft-Rocketbox
+  Лицензия MIT (текст ниже). Изменено: текстуры уменьшены, у женской модели убраны карточки ресниц и бровей.
+
+Модели обстановки и еды: Poly Haven (https://polyhaven.com), лицензия CC0 1.0
+(https://creativecommons.org/publicdomain/zero/1.0/). Название на сайте и автор:
+  wooden_table_02 (Serhii Khromov), painted_wooden_chair_01 (Kuutti Siitonen),
+  GothicBed_01 (Kirill Sannikov), painted_wooden_nightstand (Kirill Sannikov),
+  alarm_clock_01 (Yann Kervran, James Ray Cock), wall_clock (PierreB3D), vintage_microwave (Adam Nekola),
+  electric_stove (Kuutti Siitonen), vintage_electric_kettle (SV Garip), pot_enamel_01 (Kuutti Siitonen),
+  painted_wooden_cabinet (Kirill Sannikov), ladder_sectioned_01 (MP), wooden_bowl_01 (Oliver Harries),
+  food_apple_01 (Oliver Harries), food_pears_asian_01 (Amal Kumar), bananas (Alexander Shulha),
+  lemon (Kuutti Siitonen), carrot_cake (Greg Zaal, James Ray Cock), croissant (Greg Zaal, Dario Barresi),
+  hamburger_buns (Alexander Shulha), long_life_food (Mia Pecina Zorko), russian_food_cans_01 (Kosan Aziz),
+  wine_bottles_01 (Rico Cilliers, Jurita Burger), wooden_cutting_board (Kuutti Siitonen),
+  hanging_picture_frame_01 (James Ray Cock), hanging_picture_frame_02 (James Ray Cock),
+  hanging_picture_frame_03 (James Ray Cock), potted_plant_04 (James Ray Cock),
+  modern_ceiling_lamp_01 (James Ray Cock), rubber_boots (L), cardboard_box_01 (Rahul Chaudhary),
+  Lantern_01 (Rajil Jose Macatangay), sweet_potato (Jan Martens).
+
+Текстуры стен, пола и тканей: Poly Haven, CC0 1.0:
+  wood_floor (Dimitrios Savva), interior_tiles (Charlotte Baglioni),
+  beige_wall_001 (Dimitrios Savva, Rico Cilliers), long_white_tiles (Jenelle van Heerden, Sergej Majboroda),
+  white_planks_clean (Rob Tuytel), dark_wooden_planks (Amal Kumar),
+  polystyrene (Dario Barresi, Dimitrios Savva), terrazzo_tiles (Amal Kumar),
+  wool_boucle (colormass, Rico Cilliers), cotton_jersey (colormass, Rico Cilliers),
+  decrepit_wallpaper (Rob Tuytel).
+
+Шрифт интерфейса: Liberation Sans (Red Hat, Google)
+  https://github.com/liberationfonts/liberation-fonts
+  Лицензия SIL Open Font License 1.1: https://openfontlicense.org
+
+Звук. Записи с указанием автора (обрезаны, отфильтрованы, изменена высота тона):
+  Скрипы половиц — «Creaky light wooden door», fractilegames
+    https://opengameart.org/content/creaky-light-wooden-door
+    CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
+  Шорох постели — «Super Foley Pack» (leather_rustling), dklon
+    https://opengameart.org/content/super-foley-pack
+    CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
+  Тиканье часов — «Slow Clock Ticking, Seamless Looping Sfx», Nicole Marie T
+    https://opengameart.org/content/slow-clock-ticking-seamless-looping-sfx-sound-effect
+    CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+  Шаги хозяина и тихие шаги — «Walking in and out through wooden stairs», gallaecio
+    https://opengameart.org/content/walking-in-and-out-through-wooden-stairs
+    CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/ — изменённые записи шагов распространяются на тех же условиях
+  Птицы на рассвете — «Home Dawn Chorus 2020-04-28 0600», Robert EA Harvey (Wikimedia Commons)
+    https://commons.wikimedia.org/wiki/File:Home_Dawn_Chorus_2020-04-28_0600.mp3
+    CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/ — изменённая запись распространяется на тех же условиях
+
+Звук. Записи CC0 1.0:
+  Храп — «Snoring of old man», Saaabaaato (Wikimedia Commons)
+    https://commons.wikimedia.org/wiki/File:Snoring_of_old_man.ogg
+  OpenGameArt.org (https://opengameart.org): tinyworlds, antumdeluge, qubodup, rubberduck, kresiek-the-furry,
+  funnydude, nocturnalvanguard.
+Писк холодильника, будильник, сердцебиение, ночной фон и струя воды синтезированы.
+
+Голоса: синтез речи Piper (https://github.com/rhasspy/piper), голоса из набора rhasspy/piper-voices:
+ru_RU-denis-medium, ru_RU-irina-medium, en_US-bryce-medium, en_US-amy-medium
+  https://huggingface.co/rhasspy/piper-voices
+
+Движок: Unity 6.
+
+------------------------------------------------------------------------
+Microsoft Rocketbox — текст лицензии
+------------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2020 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
